@@ -10,9 +10,10 @@ A multi-role **Academic & Campus Management Portal** built with **PHP (PDO)** an
 - **Parent Portal (`parent.php`):** Student progress and fee/attendance visibility.
 - **Admissions (`admission.php`):** Online student admission application & automated SMTP email notifications (`mailer.php`).
 
-## 🛠️ Tech Stack
+## 🛠️ Tech Stack & Versions
 
-- **Backend:** PHP (PDO with prepared statements), MySQL (`portal_database.sql`)
+- **Backend:** **PHP `8.2.12`** (PDO with prepared statements)
+- **Database:** **MariaDB `10.4.32`** / MySQL (dumped via phpMyAdmin `5.2.1`, `portal_database.sql`)
 - **Email:** Configurable SMTP (`mail_config.php`)
 
 ## 🚀 Setup
