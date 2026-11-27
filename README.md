@@ -24,4 +24,4 @@ A multi-role **Academic & Campus Management Portal** built with **PHP (PDO)** an
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
