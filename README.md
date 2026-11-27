@@ -1,4 +1,4 @@
-# Horizon College Portal — Role-Based Academic Management System 🎓
+# Horizon College Portal - Role-Based Academic Management System 🎓
 
 A multi-role **Academic & Campus Management Portal** built with **PHP (PDO)** and **MySQL**, supporting **Admin**, **Faculty**, **Student**, **Parent**, and **Online Admissions** workflows.
 
@@ -24,4 +24,4 @@ A multi-role **Academic & Campus Management Portal** built with **PHP (PDO)** an
 
 ## 👤 Author
 
-- **Muhammad Abdul Hadi** — [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
+- **Muhammad Abdul Hadi** - [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
