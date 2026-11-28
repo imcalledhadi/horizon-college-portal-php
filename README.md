@@ -22,6 +22,12 @@ A multi-role **Academic & Campus Management Portal** built with **PHP (PDO)** an
 2. Update `db.php` and `mail_config.php` with your local/production database and SMTP credentials.
 3. Serve via Apache/XAMPP or `php -S localhost:8000`.
 
+## 🖼️ Screenshots
+
+| Portal Login / Home | Admin / Faculty Dashboard | Student / Parent View |
+| :---: | :---: | :---: |
+| ![Portal 1](screenshots/Screenshot%202026-11-28%20203020.png) | ![Portal 2](screenshots/Screenshot%202026-11-28%20203501.png) | ![Portal 3](screenshots/Screenshot%202026-11-28%20203541.png) |
+
 ## 👤 Author
 
 - **Muhammad Abdul Hadi** - [Portfolio](https://abdulhadi-portfolio.web.app/) · [GitHub](https://github.com/imcalledhadi) · [LinkedIn](https://www.linkedin.com/in/imcalledhadi/)
